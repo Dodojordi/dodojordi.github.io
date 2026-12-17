@@ -60,3 +60,28 @@ viewer.addEventListener("click", event => {
   if (event.target === viewer) viewer.close();
 });
 viewer.addEventListener("close", () => viewerImage.remove());
+
+// Do not count local previews or send their details to analytics providers.
+const counter = document.getElementById("page-views");
+if (counter && location.origin === new URL(document.querySelector('link[rel="canonical"]').href).origin) {
+  const badge = new Image();
+  badge.alt = "Page views";
+  badge.referrerPolicy = "no-referrer";
+  badge.onload = () => {
+    counter.append(badge);
+    counter.hidden = false;
+  };
+  badge.src = "https://hits.sh/" + location.hostname + ".svg?label=views&color=687586&labelColor=505967";
+
+  const id = counter.dataset.gaId;
+  if (/^G-[A-Z0-9]+$/.test(id)) {
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", id, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    const tag = document.createElement("script");
+    tag.async = true;
+    tag.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
+    document.head.append(tag);
+  }
+}

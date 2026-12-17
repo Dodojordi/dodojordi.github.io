@@ -11,6 +11,8 @@ This is a local Jekyll source tree for `dodojordi.github.io`. It follows [Zhixio
 
 ## Local preview
 
+The live site displays an approximate page-view count from [Hits](https://hits.sh/). Reloads can count more than once. Set `google_analytics_id` in `_config.yml` to the GA4 web stream measurement ID to enable Analytics. An empty ID disables it. Both integrations run only on the configured site origin. Local and offline previews do not send tracking requests.
+
 With Ruby and Bundler installed, run `bundle install` and `bundle exec jekyll serve`. Visit [the local preview](http://127.0.0.1:4000/). Restart Jekyll after changing the site configuration. Use `bundle exec jekyll build --safe` to build the static site in `_site/`.
 
 ## Credits
