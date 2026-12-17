@@ -1,0 +1,8 @@
+<header class="top">
+  <nav aria-label="Main">
+    <a class="brand" href="#top"><img alt="" width="28" height="28" src="assets/images/sjtu.png">{{ site.author.name }} <span class="name-zh" lang="zh-Hans">{{ site.author.name_zh }}</span></a>
+    <div class="nav-items">
+      {% for item in site.data.navigation.main %}<a href="{{ item.url }}"{% if forloop.first %} aria-current="location"{% endif %}>{{ item.title | escape }}</a>{% endfor %}
+    </div>
+  </nav>
+</header>

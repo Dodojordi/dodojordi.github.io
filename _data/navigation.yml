@@ -1,0 +1,9 @@
+main:
+  - title: Biography
+    url: "#biography-section"
+  - title: Experience
+    url: "#experience-section"
+  - title: Publications
+    url: "#publications-section"
+  - title: Awards
+    url: "#awards-section"

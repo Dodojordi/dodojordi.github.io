@@ -1,0 +1,27 @@
+<section id="publications-section">
+  <div class="pub-heading">
+    <h2>Publications</h2>
+    <a href="{{ site.author.googlescholar }}">Full list on Google Scholar</a>
+  </div>
+  <p class="key"><sup class="equal">*</sup> Equal contribution or core contributor · <sup class="lead">‡</sup> Project lead · <sup class="corr">†</sup> Corresponding author</p>
+  {% assign reports = "" | split: "," %}
+  {% assign other_papers = "" | split: "," %}
+  {% for paper in site.data.publications %}
+    {% assign label = paper.venue | downcase %}
+    {% if label contains "technical report" or label contains "tech report" %}
+      {% assign reports = reports | push: paper %}
+    {% else %}
+      {% assign other_papers = other_papers | push: paper %}
+    {% endif %}
+  {% endfor %}
+  {% assign ordered_papers = reports | concat: other_papers %}
+
+  <h3>(<em>Co-</em>)First Author Publications</h3>
+  {% for p in ordered_papers %}
+    {% if p.role == 'Co-first author' %}{% include paper.html %}{% endif %}
+  {% endfor %}
+  <h3>Co-Author Publications</h3>
+  {% for p in ordered_papers %}
+    {% unless p.role == 'Co-first author' %}{% include paper.html %}{% endunless %}
+  {% endfor %}
+</section>

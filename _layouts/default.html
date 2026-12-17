@@ -1,0 +1,21 @@
+---
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    {% include head.html %}
+  </head>
+  <body id="top">
+    <a class="skip" href="#biography-section">Skip to content</a>
+    {% include masthead.html %}
+    <div class="columns">
+      {% include author-profile.html %}
+      <main>{{ content }}</main>
+    </div>
+    <dialog class="viewer" aria-labelledby="viewer-title">
+      <form method="dialog"><strong id="viewer-title"></strong><button aria-label="Close" autofocus>×</button></form>
+      <div class="image-frame"></div>
+    </dialog>
+    <script defer src="assets/js/main.js"></script>
+  </body>
+</html>

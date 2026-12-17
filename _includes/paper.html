@@ -1,0 +1,23 @@
+{% assign boldname = site.author.name | prepend: '<strong>' | append: '</strong>' %}
+{% assign venue = p.venue | split: ' ' | first | downcase %}
+<article class="paper{% if p.thumbnail %} illustrated{% endif %}" id="{{ p.id }}">
+  {% if p.thumbnail %}
+  <button class="teaser" type="button" aria-haspopup="dialog" aria-label="Enlarge Figure 1 of {{ p.title | escape }}">
+    <img src="{{ p.thumbnail }}" alt="{{ p.figure_alt | escape }}">
+  </button>
+  {% endif %}
+  <div class="info">
+    {% if p.new %}<span class="fresh">New!</span>{% endif %}
+    <h4><span class="venue {{ venue }}">{{ p.venue }}</span><a href="{{ p.paper }}">{{ p.title | escape }}</a></h4>
+    <p class="authors">{{ p.authors | escape | replace: site.author.name, boldname | replace: '*', '<sup class="equal">*</sup>' | replace: '‡', '<sup class="lead">‡</sup>' | replace: '†', '<sup class="corr">†</sup>' }}{% if p.contribution %} · <strong>{{ p.role }} &amp; {{ p.contribution | downcase }}</strong>{% endif %}</p>
+    <div class="resources">
+      <a href="{{ p.paper }}" class="article"><i aria-hidden="true">&#xf1c1;</i> Paper</a>
+      {% if p.project %}<a class="project" href="{{ p.project }}"><i aria-hidden="true">&#xf0ac;</i> Project</a>{% endif %}
+      {% if p.code %}<a class="code" href="{{ p.code }}"><i class="brands" aria-hidden="true">&#xf09b;</i> {% if p.id == "su01" %}Repository{% else %}Code{% endif %}</a>{% endif %}
+      {% if p.model %}<a href="{{ p.model }}" class="hub">🤗 Model</a>{% endif %}
+      {% if p.dataset %}<a href="{{ p.dataset }}" class="hub">🤗 Dataset</a>{% endif %}
+      {% if p.collection %}<a href="{{ p.collection }}" class="hub">🤗 Models &amp; Data</a>{% endif %}
+      {% if p.stars %}<a class="stars" href="{{ p.code }}/stargazers" title="GitHub stars on {{ site.stars_updated }}" aria-label="{{ p.stars }} GitHub stars on {{ site.stars_updated }}"><i aria-hidden="true">&#xf005;</i> {{ p.stars }}</a>{% endif %}
+    </div>
+  </div>
+</article>

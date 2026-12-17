@@ -1,0 +1,17 @@
+{% assign a = site.author %}
+<aside class="profile" itemscope itemtype="https://schema.org/Person">
+  {% if a.avatar %}<img class="portrait" alt="{{ a.name }}" src="{{ a.avatar }}">{% endif %}
+  <h1><span itemprop="name">{{ a.name }}</span> <span class="name-zh" lang="zh-Hans" itemprop="alternateName">{{ a.name_zh }}</span></h1>
+  <p>{{ a.bio }}</p>
+  <p class="school" itemprop="affiliation">{{ a.employer }}</p>
+  <address>
+    <a class="mail" href="mailto:{{ a.email }}" title="{{ a.email }}" aria-label="Email {{ a.email }}"><i aria-hidden="true">&#xf0e0;</i></a>
+    <a class="github" href="https://github.com/{{ a.github }}" title="GitHub" aria-label="GitHub"><i aria-hidden="true" class="brands">&#xf09b;</i></a>
+    <a class="scholar" href="{{ a.googlescholar }}" title="Google Scholar" aria-label="Google Scholar"><i aria-hidden="true" class="academic">&#xe828;</i></a>
+    <button type="button" class="wechat" title="WeChat" aria-label="WeChat"
+      {% if a.wechat_qr %}aria-haspopup="dialog" data-qr="{{ a.wechat_qr | escape }}"{% else %}disabled{% endif %}>
+      <i class="brands" aria-hidden="true">&#xf1d7;</i>
+    </button>
+  </address>
+  <p class="updated">Updated: {{ site.updated }}</p>
+</aside>

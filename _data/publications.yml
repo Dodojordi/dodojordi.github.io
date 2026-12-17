@@ -1,0 +1,101 @@
+- id: sp3o
+  title: 'Rethinking Critic Learning in PPO: Understanding and Mitigating Value Flattening'
+  authors: Yizhuo Li*, Jianhao Yan*, Yun Luo‡†, Zhi Wang, Futing Wang, Rong-Xi Tan, Kanghui Tian, Ganqu Cui, Ning Ding, Peilin Zhao†, Yafu Li†, Yu Cheng†
+  venue: ICLR 2027
+  role: Co-first author
+  paper: https://arxiv.org/abs/2609.18708
+  code: https://github.com/Dodojordi/SP3O
+  project: https://dodojordi.github.io/SP3O/
+  thumbnail: assets/images/sp3o.png
+  figure_alt: "Monte Carlo values and PPO critic predictions along correct and incorrect responses at four checkpoints."
+  new: true
+  stars: 29
+
+- id: su01
+  title: Achieving Gold-Medal-Level Olympiad Reasoning via Simple and Unified Scaling
+  authors: Yafu Li*‡†, Runzhe Zhan*, Haoran Zhang*, Shunkai Zhang*, Yizhuo Li*, Zhilin Wang, Jiacheng Chen, Futing Wang, Xuyang Hu, Yuchen Fan, Bangjie Xu, Yucheng Su, Xinmiao Han, Chenxi Li, Haodi Lei, Yufeng Zhao, Zejin Lin, Qianjia Cheng, Tong Zhu, Xiaoye Qu, Ganqu Cui, Peng Ye†, Yun Luo†, Zhouchen Lin, Yu Qiao, Bowen Zhou†, Ning Ding†, Yu Cheng†
+  venue: Technical report 2026
+  role: Co-first author
+  contribution: Core contributor
+  thumbnail: assets/images/su01.png
+  figure_alt: "IMO-ProofBench results for SU-01 and other reasoning models."
+  paper: https://arxiv.org/abs/2605.13301
+  code: https://github.com/Simplified-Reasoning/SU-01
+  project: https://simplified-reasoning.github.io/SU-01/
+  stars: 97
+
+- id: sre
+  title: Agent Learning from Single-Feedback Deployment Experience
+  authors: Rong-Xi Tan*, Yizhuo Li*, Wenjie Wang*, Xiaoye Qu, Qiwei Chen, Tong Zhu, Yun Luo, Zhi Wang, Chao Qian†, Yu Cheng†, Yang Yang†, Yafu Li†
+  venue: arXiv 2026
+  role: Co-first author
+  paper: https://arxiv.org/abs/2611.35765
+  code: https://github.com/trxcc/SRE
+  thumbnail: assets/images/sre.png
+  figure_alt: "How a deployed agent learns from one live attempt and explores alternatives in a sandbox."
+  collection: https://huggingface.co/collections/trxcc2002/sre-deal
+  stars: 16
+
+- id: setcon
+  title: 'SetCon: Towards Open-Ended Referring Segmentation via Set-Level Concept Prediction'
+  authors: Zhixiong Zhang*, Yizhuo Li*, Shuangrui Ding‡, Yuhang Zang†, Shengyuan Ding, Long Xing, Yibin Wang, Qiaosheng Zhang, Jiaqi Wang†
+  venue: NeurIPS 2026
+  role: Co-first author
+  paper: https://arxiv.org/abs/2605.20110
+  code: https://github.com/rookiexiong7/SetCon
+  thumbnail: assets/images/setcon.png
+  figure_alt: "SetCon compared with per-token segmentation, with examples and benchmark scores."
+  model: https://huggingface.co/rookiexiong/SetCon-8B
+  dataset: https://huggingface.co/datasets/rookiexiong/setcon_training_datasets
+  stars: 21
+
+- id: simpleopd
+  thumbnail: assets/images/simpleopd.png
+  figure_alt: "IMO-ProofBench scores before and after applying SimpleOPD."
+  title: 'SimpleOPD: Simple Tokenizer-Agnostic On-Policy Distillation for Long-Context Reasoning'
+  authors: Haonan He*, Haodi Lei*, Yun Luo‡, Haoran Zhang, Shunkai Zhang, Yizhuo Li, Shengji Tang, Zhilin Wang, Runzhe Zhan, Lei Bai, Ganqu Cui, Fangchen Yu†, Yafu Li†, Peng Ye†, Ning Ding†, Yu Cheng†
+  venue: arXiv 2026
+  paper: https://arxiv.org/abs/2608.14277
+
+- id: omibench
+  thumbnail: assets/images/omibench.png
+  figure_alt: "A single-image geometry problem alongside an OMIBench problem requiring three diagrams."
+  title: 'OMIBench: Benchmarking Olympiad-Level Multi-Image Reasoning in Large Vision-Language Models'
+  authors: Qiguang Chen*, Chengyu Luan*, Jiajun Wu, Qiming Yu, Yi Yang, Yizhuo Li, Jingqi Tong, Xiachong Feng, Libo Qin†, Wanxiang Che†
+  venue: ACL 2026
+  paper: https://aclanthology.org/2026.acl-long.2090/
+  code: https://github.com/LightChen233/OMIBench
+  stars: 2
+
+- id: combench
+  thumbnail: assets/images/combench.png
+  figure_alt: "The 2025 IMO Problem 6, its proof and a sample grid construction."
+  title: 'ComBench: A Benchmark for Rigorous Proof Reasoning and Constructive Realization in Olympiad-Level Combinatorics'
+  authors: Shunkai Zhang*, Haoran Zhang*, Yun Luo†, Qianjia Cheng, Haodi Lei, Yizhuo Li, Runzhe Zhan, Zhilin Wang, Bangjie Xu, Yucheng Su, Xinmiao Han, Xiaoye Qu, Dongrui Liu, Zhouchen Lin, Yu Qiao, Ning Ding, Yafu Li†, Yu Cheng†
+  venue: arXiv 2026
+  paper: https://arxiv.org/abs/2606.10479
+  code: https://github.com/Simplified-Reasoning/ComBench
+  project: https://simplified-reasoning.github.io/ComBench/
+  stars: 13
+
+- id: p1-vl
+  thumbnail: assets/images/p1-vl.png
+  figure_alt: "High School Physics Olympiad Benchmark scores for P1-VL and other models."
+  title: 'P1-VL: Bridging Visual Perception and Scientific Reasoning in Physics Olympiads'
+  authors: Yun Luo*‡†, Futing Wang*, Qianjia Cheng*, Fangchen Yu*, Haodi Lei, Jianhao Yan, Chenxi Li, Jiacheng Chen, Yufeng Zhao, Haiyuan Wan, Yuchen Zhang, Shenghe Zheng, Junchi Yao, Qingyang Zhang, Haonan He, Wenxuan Zeng, Li Sheng, Chengxing Xie, Yuxin Zuo, Yizhuo Li, Yulun Wu, Rui Huang, Dongzhan Zhou, Kai Chen, Yu Qiao, Lei Bai†, Yu Cheng†, Ning Ding†, Bowen Zhou†, Peng Ye†, Ganqu Cui‡†
+  venue: Technical report 2026
+  paper: https://arxiv.org/abs/2602.09443
+  code: https://github.com/PRIME-RL/P1-VL
+  project: https://prime-rl.github.io/P1-VL/
+  stars: 14
+
+- id: p1
+  thumbnail: assets/images/p1.png
+  figure_alt: "Model scores on the 2025 International Physics Olympiad compared with medal thresholds."
+  title: 'P1: Mastering Physics Olympiads with Reinforcement Learning'
+  authors: Jiacheng Chen*, Qianjia Cheng*, Fangchen Yu*, Haiyuan Wan, Yuchen Zhang, Shenghe Zheng, Junchi Yao, Qingyang Zhang, Haonan He, Yun Luo, Yufeng Zhao, Futing Wang, Li Sheng, Chengxing Xie, Yuxin Zuo, Yizhuo Li, Wenxuan Zeng, Yulun Wu, Rui Huang, Dongzhan Zhou, Kai Chen, Yu Qiao, Lei Bai†, Yu Cheng†, Ning Ding†, Bowen Zhou†, Peng Ye‡†, Ganqu Cui‡†
+  venue: Technical report 2025
+  paper: https://arxiv.org/abs/2511.13612
+  code: https://github.com/PRIME-RL/P1
+  project: https://prime-rl.github.io/P1/
+  stars: 93
