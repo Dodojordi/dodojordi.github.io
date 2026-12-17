@@ -1,7 +1,7 @@
 {% assign a = site.author %}
 <aside class="profile" itemscope itemtype="https://schema.org/Person">
   {% if a.avatar %}<img class="portrait" alt="{{ a.name }}" src="{{ a.avatar }}">{% endif %}
-  <h1><span itemprop="name">{{ a.name }}</span> <span class="name-zh" lang="zh-Hans" itemprop="alternateName">{{ a.name_zh }}</span></h1>
+  <h1 itemprop="name">{{ a.name }}</h1>
   <p>{{ a.bio }}</p>
   <p class="school" itemprop="affiliation">{{ a.employer }}</p>
   <address>

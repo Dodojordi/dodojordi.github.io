@@ -4,7 +4,7 @@ This is a local Jekyll source tree for `dodojordi.github.io`. It follows [Zhixio
 
 ## Editing
 
-- [\_config.yml](_config.yml) contains the name, contact information and update date. Set `author.wechat_qr` to the local QR code image path to enable the WeChat button. Set `author.avatar` to a relative image path such as `assets/images/profile.jpg` to show a circular photograph. Omit the field to hide the photograph.
+- [\_config.yml](_config.yml) contains the name, contact information and update date. Set `author.wechat_qr` to the local QR code image path to enable the WeChat button. Set `author.avatar` to a relative image path such as `assets/images/profile.jpg` to show a portrait. Omit the field to hide the photograph.
 - [\_pages/about.md](_pages/about.md) contains the biography, education, internship and awards.
 - [\_data/publications.yml](_data/publications.yml) contains the papers. The role `Co-first author` selects the first group. Within each group, entries with `Technical report` or `Tech report` in the venue appear first. Reports and other papers each retain their order in the data file. Each entry has a Figure 1 thumbnail and descriptive alternative text. Author markers `*`, `‡` and `†` denote equal contribution (core contributors for SU-01), project lead and correspondence. GitHub star counts are a snapshot from December 17, 2026.
 - The local CV is excluded from the website build.
@@ -29,4 +29,4 @@ Each paper uses its own Figure 1, rendered from the linked PDF. Select a thumbna
 - [P1-VL](https://arxiv.org/pdf/2602.09443#page=1)
 - [P1](https://arxiv.org/pdf/2511.13612#page=1)
 
-The font files are distributed under the SIL Open Font License. See the licenses for [Noto Sans SC](assets/fonts/noto-sans-sc-LICENSE.txt), [Lobster](assets/fonts/lobster-LICENSE.txt) and [Font Awesome and Academicons](assets/fonts/icons-LICENSE.txt). English text follows the reference page’s system font order of Georgia, Times New Roman and serif. The Chinese name uses a local three-character Noto Sans SC subset.
+The font files are distributed under the SIL Open Font License. See the licenses for [Lobster](assets/fonts/lobster-LICENSE.txt) and [Font Awesome and Academicons](assets/fonts/icons-LICENSE.txt). English text follows the reference page’s system font order of Georgia, Times New Roman and serif.

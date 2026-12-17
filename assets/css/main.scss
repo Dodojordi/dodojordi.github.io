@@ -1,11 +1,5 @@
 ---
 ---
-@font-face {
-  font-family: 'Noto Sans SC';
-  font-weight: 600;
-  src: url('../fonts/name-zh.woff2') format('woff2');
-  font-display: swap;
-}
 @font-face { font-family: Symbols; src: url('../fonts/solid.woff2') format('woff2'); }
 @font-face { font-family: Brands; src: url('../fonts/brand.woff2') format('woff2'); }
 @font-face { font-family: Scholar; src: url('../fonts/scholar.woff2') format('woff2'); }
@@ -42,14 +36,9 @@ i { font: 1em/1 Symbols; }
   background: rgba(255,255,255,.94); backdrop-filter: blur(8px);
   border-bottom: 1px solid $hairline;
 }
-nav, .brand, .nav-items { display: flex; align-items: center; }
+nav, .nav-items { display: flex; align-items: center; }
 nav { max-width: 1400px; margin: auto; padding: 12px 16px; justify-content: space-between; gap: 16px; }
-.brand { gap: 8px; color: $ink; font-weight: bold; font-size: 18px; white-space: nowrap; }
-.name-zh {
-  font: 600 .92em/1.2 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-  letter-spacing: .12em;
-  white-space: nowrap;
-}
+.brand { color: $ink; font-weight: bold; font-size: 18px; white-space: nowrap; }
 .nav-items {
   gap: 12px; flex-wrap: wrap;
   a {
@@ -68,16 +57,16 @@ nav { max-width: 1400px; margin: auto; padding: 12px 16px; justify-content: spac
   padding: 20px 18px; border-radius: 16px;
   box-shadow: 0 10px 28px rgba(16,24,40,.12);
   h1 {
-    display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .38em;
-    font-size: 28px; margin: 12px 0 6px;
+    font-size: 28px; line-height: 1.25; margin: 12px 0 10px;
   }
   p:not(.updated) { font-weight: 500; line-height: 1.5; color: #1f2a37; }
   p.school { color: #4b5563; margin: 4px 0; }
   .updated { text-align: center; color: #9ca3af; margin-top: 12px; font-size: 13px; }
 }
 .portrait {
-  width: 95%; aspect-ratio: 1; display: block; margin: auto;
-  object-fit: cover; object-position: 50% 15%; border-radius: 50%;
+  display: block; width: 95%; margin: auto;
+  aspect-ratio: 750 / 1144; object-fit: cover; object-position: left center;
+  border-radius: 44% / 21%;
   border: 1px solid $hairline; box-shadow: 0 6px 18px rgba(16,24,40,.14);
 }
 address {
@@ -105,6 +94,12 @@ section { padding: 22px 20px; }
   font-size: .95em; line-height: 1; white-space: nowrap;
 }
 .pub-heading a { font-size: 13px; line-height: 1.6; padding: 2px 0; }
+.site-credit {
+  padding: 0 16px 24px; text-align: center; text-wrap: balance;
+  font-size: 13px; color: #6b7280;
+  a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+  a:hover, a:focus-visible { color: $blue; }
+}
 @import "papers";
 @import "details";
 .viewer {

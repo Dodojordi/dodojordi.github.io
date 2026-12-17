@@ -8,7 +8,6 @@
   project: https://dodojordi.github.io/SP3O/
   thumbnail: assets/images/sp3o.png
   figure_alt: "Monte Carlo values and PPO critic predictions along correct and incorrect responses at four checkpoints."
-  new: true
   stars: 29
 
 - id: su01
@@ -23,6 +22,10 @@
   code: https://github.com/Simplified-Reasoning/SU-01
   project: https://simplified-reasoning.github.io/SU-01/
   stars: 97
+  press:
+    outlet: 机器之心
+    icon: assets/images/jiqizhixin.ico
+    url: "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&chksm=85dcf877671826ab6f6016c3db094f12e29d9d09f0f241cbe4681508723c8cb59c273de7aaa9&idx=2&mid=2651033906&sn=0b1740c5d9752ce6ff21a9d21a4b9d1e"
 
 - id: sre
   title: Agent Learning from Single-Feedback Deployment Experience
@@ -99,3 +102,7 @@
   code: https://github.com/PRIME-RL/P1
   project: https://prime-rl.github.io/P1/
   stars: 93
+  press:
+    outlet: 量子位
+    icon: assets/images/qbitai.ico
+    url: "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247845825&idx=2&sn=8437489044325eed2433d6c7433b5cfa&chksm=e8dd30b3dfaab9a5f67b233b5ce41b63233054fde51bf8298bad8e12b147bde674272da669b7#rd"

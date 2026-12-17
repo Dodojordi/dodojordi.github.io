@@ -9,9 +9,9 @@ permalink: /
 
 I am a first-year Ph.D. student in the School of Artificial Intelligence at [**Shanghai Jiao Tong University**](https://en.sjtu.edu.cn/). I received my bachelor’s degree from [**Harbin Institute of Technology**](https://en.hit.edu.cn/) in 2026.
 
-My research focuses on **reinforcement learning for large language models**, especially **mathematical and scientific reasoning** and **learning from user feedback**. As a research intern at [**Shanghai AI Laboratory**](https://www.shlab.org.cn/), I have worked on [P1](https://prime-rl.github.io/P1/) and [SU-01](https://simplified-reasoning.github.io/SU-01/) for Olympiad-level reasoning.
+My research focuses on **Reinforcement Learning for large language models**. As a research intern at [**Shanghai AI Laboratory**](https://www.shlab.org.cn/), I have worked on the [P1](https://prime-rl.github.io/P1/) and [SU-01](https://simplified-reasoning.github.io/SU-01/) series for Olympiad-level scientific reasoning.
 
-I’m also a Chelsea FC fan. <span class="fan-emoji" aria-hidden="true">💙⚽</span>
+I’m also a [Chelsea FC](https://www.chelseafc.com/en) fan. <span class="fan-emoji" aria-hidden="true">💙⚽</span>
 
 **I’m happy to discuss research ideas and potential collaborations. Please feel free to [email me](mailto:{{ site.author.email }})!**
 {: .contact}
@@ -36,6 +36,20 @@ I’m also a Chelsea FC fan. <span class="fan-emoji" aria-hidden="true">💙⚽<
 </section>
 
 {% include publications.html %}
+
+<section id="project-section">
+  <h2>Project</h2>
+  <div class="appointment project-entry">
+    <img src="assets/images/roller.png" alt="" width="72" height="72">
+    <div>
+      <h3><a href="https://github.com/Valen-Team/Roller">Roller <i class="brands" aria-hidden="true">&#xf09b;</i></a></h3>
+      <p>Roller runs AI agents on benchmark tasks, scores their solutions, and exports the trajectories for supervised fine-tuning.</p>
+      <ul>
+        <li>Contributed to multimodal and multi-session data support and end-to-end testing.</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
 <section id="awards-section">
   <h2>Honors &amp; Awards</h2>

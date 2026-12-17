@@ -1,18 +1,17 @@
 title: "Yizhuo Li"
-description: "Yizhuo Li is a PhD student at Shanghai Jiao Tong University studying reinforcement learning for AI agents and mathematical and scientific reasoning."
+description: "Yizhuo Li is a PhD student at Shanghai Jiao Tong University studying reinforcement learning for large language models."
 url: "https://dodojordi.github.io"
 repository: "Dodojordi/dodojordi.github.io"
 
 author:
   name: "Yizhuo Li"
-  name_zh: "李屹焯"
   avatar: "assets/images/profile.jpg"
   bio: "Ph.D. Student"
   employer: "Shanghai Jiao Tong University"
   googlescholar: "https://scholar.google.com/citations?user=oRbmprQAAAAJ"
   email: "dodojordi2004@gmail.com"
   github: "Dodojordi"
-  # wechat_qr: "assets/images/wechat.png"
+  wechat_qr: "assets/images/wechat.jpg"
 
 include: [_pages]
 exclude: [README.md, Gemfile, Gemfile.lock, vendor, CV.pdf]

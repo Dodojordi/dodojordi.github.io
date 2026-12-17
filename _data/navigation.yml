@@ -5,5 +5,7 @@ main:
     url: "#experience-section"
   - title: Publications
     url: "#publications-section"
+  - title: Project
+    url: "#project-section"
   - title: Awards
     url: "#awards-section"

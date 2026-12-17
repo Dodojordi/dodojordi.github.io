@@ -8,6 +8,14 @@
   p { margin-top: 4px; line-height: 1.45; }
   > div:not(.period) { font-size: 16px; }
 }
+.appointment.project-entry {
+  flex-wrap: nowrap;
+  img { width: clamp(44px, 10vw, 72px); height: auto; }
+  h3 a { color: $blue; }
+  i { font-size: 15px; }
+  ul { margin-top: 6px; padding-left: 1em; color: $secondary; font-size: 14px; line-height: 1.5; }
+  li::marker { content: "– "; }
+}
 .education { margin-top: 24px; }
 .degrees li, .honors li {
   display: flex; align-items: baseline; gap: 12px;
@@ -58,10 +66,7 @@
 }
 @media (max-width: 425px) {
   .nav-items { justify-content: space-between; column-gap: 2px; }
-  .nav-items a { padding-inline: 2px; }
-}
-@media (max-width: 379px) {
-  .nav-items a { font-size: 3.75vw; }
+  .nav-items a { padding-inline: 2px; font-size: min(3.4vw, 14px); }
 }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }

@@ -17,7 +17,12 @@
       {% if p.model %}<a href="{{ p.model }}" class="hub">🤗 Model</a>{% endif %}
       {% if p.dataset %}<a href="{{ p.dataset }}" class="hub">🤗 Dataset</a>{% endif %}
       {% if p.collection %}<a href="{{ p.collection }}" class="hub">🤗 Models &amp; Data</a>{% endif %}
-      {% if p.stars %}<a class="stars" href="{{ p.code }}/stargazers" title="GitHub stars on {{ site.stars_updated }}" aria-label="{{ p.stars }} GitHub stars on {{ site.stars_updated }}"><i aria-hidden="true">&#xf005;</i> {{ p.stars }}</a>{% endif %}
+      {% if p.stars or p.press %}
+      <span class="stars-press">
+        {% if p.stars %}<a class="stars" href="{{ p.code }}/stargazers" title="GitHub stars on {{ site.stars_updated }}" aria-label="{{ p.stars }} GitHub stars on {{ site.stars_updated }}"><i aria-hidden="true">&#xf005;</i> {{ p.stars }}</a>{% endif %}
+        {% if p.press %}<a class="press" href="{{ p.press.url | escape }}" lang="zh-Hans">{% if p.press.icon %}<img src="{{ p.press.icon | escape }}" width="14" height="14" alt="">{% endif %}{{ p.press.outlet | escape }}</a>{% endif %}
+      </span>
+      {% endif %}
     </div>
   </div>
 </article>
