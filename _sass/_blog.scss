@@ -18,7 +18,8 @@
     p { font-size: 17px; text-wrap: pretty; }
     ul {
       display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 16px;
-      margin-top: 18px; color: #35445b; font-weight: 600;
+      margin-top: 18px; font-weight: 600;
+      a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
       @media (max-width: 540px) { grid-template-columns: repeat(2, 1fr); }
       @media (max-width: 360px) { grid-template-columns: 1fr; }
     }
