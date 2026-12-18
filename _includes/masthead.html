@@ -1,8 +1,16 @@
 <header class="top">
   <nav aria-label="Main">
-    <a class="brand" href="#top">Happy to see U! 🥳</a>
+    <a class="brand" href="{% if is_blog %}{{ '/' | relative_url }}{% else %}#top{% endif %}">Happy to see U! 🥳</a>
     <div class="nav-items">
-      {% for item in site.data.navigation.main %}<a href="{{ item.url }}"{% if forloop.first %} aria-current="location"{% endif %}>{{ item.title | escape }}</a>{% endfor %}
+      {% for item in site.data.navigation.main %}
+        {% assign target = item.url %}
+        {% if item.url == '/blog/' %}
+          {% assign target = item.url | relative_url %}
+        {% elsif is_blog %}
+          {% assign target = '/' | relative_url | append: item.url %}
+        {% endif %}
+        <a href="{{ target }}"{% if is_blog and item.url == '/blog/' %} aria-current="page"{% elsif is_blog == false and forloop.first %} aria-current="location"{% endif %}>{{ item.title | escape }}</a>
+      {% endfor %}
     </div>
   </nav>
 </header>

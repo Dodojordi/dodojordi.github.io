@@ -9,3 +9,5 @@ main:
     url: "#project-section"
   - title: Awards
     url: "#awards-section"
+  - title: Blog
+    url: "/blog/"

@@ -1,0 +1,82 @@
+.reading {
+  max-width: 790px; margin: auto; min-height: 78vh;
+  padding: clamp(32px, 6vw, 80px) 22px; overflow-wrap: anywhere;
+  h1 { font-size: clamp(30px, 5vw, 42px); line-height: 1.25; margin: 18px 0 12px; }
+  .deck { font-size: 18px; color: $secondary; }
+  .back, time, .topic, .byline { font: 14px/1.6 system-ui, sans-serif; }
+  .byline, .filters { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; }
+  time { color: $secondary; }
+  .topic { display: inline-block; color: #30558a; background: #eef4ff; border-radius: 12px; padding: 1px 9px; font-size: 13px; }
+  input, select {
+    font: 15px system-ui, sans-serif; background: white; padding: 10px;
+    color: $ink; max-width: 100%; border-radius: 8px; border: 1px solid #c8d1de;
+  }
+  input { flex: 1 1 14rem; }
+  .empty, .entry { border-top: 1px solid $hairline; padding: 24px 0; }
+  .empty { margin-top: 12px; color: $secondary; }
+  .entry {
+    h2 { margin: 5px 0; line-height: 1.35; }
+    h2 a { color: $ink; }
+    h2 a:hover { color: $blue; }
+    .topic { margin: 10px 4px 0 0; }
+  }
+}
+.prose {
+  i { font: inherit; font-style: italic; }
+  margin: 26px 0; padding: 16px 0; border-block: 1px solid $hairline;
+  font-size: 17px; line-height: 1.85;
+  p, ul, ol, pre, table, blockquote, figure { margin: 1em 0; }
+  h2, h3 { margin: 1.5em 0 .5em; line-height: 1.4; }
+  ul { list-style: disc; padding-left: 1.4em; }
+  img { display: block; max-width: 100%; height: auto; margin: auto; }
+  figcaption { text-align: center; font-size: 14px; color: $secondary; }
+  blockquote { border-left: 3px solid $blue; padding-left: 1em; color: $secondary; }
+  table, mjx-container[display="true"] { display: block; overflow-x: auto; }
+  table { border-collapse: collapse; }
+  th, td { padding: 6px 12px; border: 1px solid $hairline; }
+  code { font: .88em/1.65 monospace; background: $card; padding: 2px 4px; }
+  pre { padding: 16px; overflow-x: auto; background: $card; border-radius: 8px; }
+  pre code { padding: 0; }
+  .highlight {
+    .c, .c1, .cm { color: #556575; font-style: italic; }
+    .k, .kd, .kn, .kr, .kc { color: #8232a6; }
+    .s, .s1, .s2, .sb { color: #10724f; }
+    .nf, .nb, .nc, .mi, .mf { color: #135cb0; }
+    .o, .nt { color: #a22a45; }
+  }
+}
+.reading {
+  .archive-top, #pagination, .dates { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .archive-top, #pagination { justify-content: space-between; }
+  .categories {
+    margin: 26px 0 0; padding: 0; justify-content: flex-start; flex-wrap: wrap;
+    flex-direction: row; gap: 6px 19px; font: 14px/2 system-ui, sans-serif;
+    a { color: $secondary; border-bottom: 2px solid transparent; }
+    a:hover, a[aria-current] { color: $blue; border-color: currentColor; }
+  }
+  .byline { margin-top: 18px; }
+  .filters { margin: 14px 0 10px; }
+  .dates, #pagination { font: 14px/1.6 system-ui, sans-serif; margin: 0 0 26px; color: $secondary; }
+  .dates input, .dates select { font-size: 13px; padding: 6px; }
+  button:disabled { color: $secondary; opacity: .55; cursor: default; }
+  .paper-date { margin-left: 1rem; color: $secondary; font-size: 14px; }
+  .entry { display: flow-root; }
+  .cover { float: right; width: 24%; margin: 6px 0 6px 18px; border-radius: 6px; }
+  .topic:hover { text-decoration: underline; }
+  .prose .anchor { font-weight: normal; color: $secondary; margin-left: .4em; font-size: .75em; }
+}
+
+.note-like {
+  text-align: center; margin: 28px 0;
+  button {
+    display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px;
+    font: 500 15px/1.5 system-ui, sans-serif; background: white; color: $secondary;
+    border: 1px solid $hairline; border-radius: 24px;
+    svg { fill: none; }
+    &:hover, &[aria-pressed="true"] { color: #bc2546; border-color: #ffc3d0; background: #fff4f6; }
+    &[aria-pressed="true"] svg { fill: currentColor; }
+    &:disabled { cursor: wait; }
+  }
+  .like-count { font-variant-numeric: tabular-nums; }
+  small { display: block; color: $secondary; margin-top: 6px; }
+}

@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign archive = '/blog/' | relative_url %}
+<article>
+  <a class="back" href="{{ archive }}?category={{ page.kind }}">← {{ site.data.topics[page.kind] }}</a>
+  <h1>{{ page.title | escape }}</h1>
+  {% if page.summary %}<p class="deck">{{ page.summary | escape }}</p>{% endif %}
+  <div class="byline">
+    <a href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time>
+    {% if page.paper %}<a href="{{ page.paper | escape }}">Paper{% if page.paperDate %} · {{ page.paperDate | escape }}{% endif %} ↗</a>{% endif %}
+    {% for tag in page.tags %}<a class="topic" href="{{ archive }}?category={{ page.kind }}&amp;tag={{ tag | url_encode }}">{{ tag | escape }}</a>{% endfor %}
+  </div>
+  <div class="prose">{{ content }}</div>
+  {% if page.kind == "notes" and site.note_likes %}{% include note-like.html %}{% endif %}
+  <a class="back" href="{{ archive }}">← All posts</a>
+</article>

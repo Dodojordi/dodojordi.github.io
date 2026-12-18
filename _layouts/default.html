@@ -1,25 +1,33 @@
 ---
 ---
 <!doctype html>
-<html lang="en">
+{% assign is_blog = false %}
+{% if page.url contains '/blog/' %}{% assign is_blog = true %}{% endif %}
+<html lang="{{ page.lang | default: 'en' | escape }}">
   <head>
     {% include head.html %}
   </head>
   <body id="top">
-    <a class="skip" href="#biography-section">Skip to content</a>
+    <a class="skip" href="#main">Skip to content</a>
     {% include masthead.html %}
+    {% if is_blog %}
+    <main id="main" class="reading">{{ content }}</main>
+    {% else %}
     <div class="columns">
       {% include author-profile.html %}
-      <main>{{ content }}</main>
+      <main id="main">{{ content }}</main>
     </div>
+    {% endif %}
     <footer class="site-credit">
-      Thanks to <a href="https://rookiexiong7.github.io/">Zhixiong Zhang</a> for the template and guidance.
+      {% if page.url == '/' %}
+      <a href="https://rookiexiong7.github.io/">Zhixiong Zhang’s homepage</a> served as a reference for this site. Many thanks to him for his generous guidance.
+      {% endif %}
       <div id="page-views" data-ga-id="{{ site.google_analytics_id | escape }}" hidden></div>
     </footer>
     <dialog class="viewer" aria-labelledby="viewer-title">
       <form method="dialog"><strong id="viewer-title"></strong><button aria-label="Close" autofocus>×</button></form>
       <div class="image-frame"></div>
     </dialog>
-    <script defer src="assets/js/main.js"></script>
+    <script defer src="{{ '/assets/js/main.js' | relative_url }}"></script>
   </body>
 </html>

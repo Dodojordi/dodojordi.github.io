@@ -1,0 +1,6 @@
+{%- assign ordered = "" | split: "," -%}
+{%- assign days = site.posts | group_by_exp: "post", "post.date | date: '%Y-%m-%d'" -%}
+{%- for day in days -%}
+  {%- assign batch = day.items | sort: "slug" | reverse | sort: "paperDate", "first" | reverse -%}
+  {%- assign ordered = ordered | concat: batch -%}
+{%- endfor -%}

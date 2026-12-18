@@ -1,0 +1,11 @@
+<div class="note-like" data-slug="{{ page.slug | escape }}" hidden>
+  <button type="button" aria-pressed="false" disabled lang="en">
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
+      <path d="M12 21 3.7 12.8C-2 6.9 6 0 12 6.2 18 0 26 6.9 20.3 12.8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </svg>
+    <span class="like-label">Like</span>
+    <span class="like-count"></span>
+  </button>
+  <small role="status" lang="en"></small>
+</div>
+<script defer src="{{ '/assets/js/note-like.js' | relative_url }}"></script>

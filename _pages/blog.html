@@ -1,0 +1,57 @@
+---
+layout: default
+title: Blog
+permalink: /blog/
+summary: Research notes and essays by Yizhuo Li.
+---
+{% include blog-order.html %}
+<div class="archive-top">
+  <a class="back" href="{{ '/' | relative_url }}">← Yizhuo Li</a>
+  <a class="back" href="{{ '/blog/feed.xml' | relative_url }}">RSS ↗</a>
+</div>
+<h1>Blog</h1>
+<p class="deck">Personal notes and paper reviews.</p>
+<nav class="categories" aria-label="Blog categories">
+  {% for pair in site.data.topics %}<a href="?category={{ pair[0] }}" data-kind="{{ pair[0] }}">{{ pair[1] }}</a>{% endfor %}
+</nav>
+{% if ordered.size > 0 %}
+<form id="filters" hidden>
+  <div class="filters">
+    <input type="search" aria-label="Search posts" placeholder="Search titles, summaries and keywords" name="q">
+    <select name="tag" aria-label="Filter by tag">
+      <option value="">All topics</option>
+      {% assign topics = site.tags | sort %}
+      {% for tag in topics %}<option>{{ tag[0] | escape }}</option>{% endfor %}
+    </select>
+  </div>
+  <div class="dates">
+    <label>From <input type="date" name="from"></label>
+    <label>To <input type="date" name="to"></label>
+    <select name="sort" aria-label="Sort by date">
+      <option value="desc">Newest first</option>
+      <option value="asc">Oldest first</option>
+    </select>
+    <button type="reset">Clear</button>
+  </div>
+</form>
+{% for post in ordered %}
+<article class="entry" data-kind="{{ post.kind | escape }}" data-keywords="{{ post.keywords | join: ' ' | escape }}" lang="{{ post.lang | default: 'en' | escape }}">
+  <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+  · <a class="back" href="?category={{ post.kind }}">{{ site.data.topics[post.kind] }}</a>
+  {% if post.paperDate %}<span class="paper-date">Paper · {{ post.paperDate | escape }}</span>{% endif %}
+  {% if post.cover %}<img class="cover" loading="lazy" src="{{ post.cover | relative_url | escape }}" alt="">{% endif %}
+  <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+  {% if post.summary %}<p>{{ post.summary | escape }}</p>{% endif %}
+  {% for tag in post.tags %}<a class="topic" href="?category={{ post.kind }}&amp;tag={{ tag | url_encode }}">{{ tag | escape }}</a>{% endfor %}
+</article>
+{% endfor %}
+<p id="no-matches" hidden role="status">No matching posts. Try another topic or <a href="?">show all posts</a>.</p>
+<div id="pagination" hidden>
+  <button id="prev" type="button">← Previous</button>
+  <span id="page-info" aria-live="polite"></span>
+  <button id="next" type="button">Next →</button>
+</div>
+{% else %}
+<p class="empty">No posts yet. <a href="{{ '/' | relative_url }}#publications-section">Browse publications →</a></p>
+{% endif %}
+<script defer src="{{ '/assets/js/blog.js' | relative_url }}"></script>

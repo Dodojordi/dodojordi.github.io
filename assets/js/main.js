@@ -1,9 +1,10 @@
 const bar = document.querySelector(".top");
-const links = Array.from(document.querySelectorAll(".nav-items a"));
+const links = Array.from(document.querySelectorAll('.nav-items a[href^="#"]'));
 const sections = links.map(link => document.querySelector(link.hash));
 let active, pending = false;
 function syncNavigation() {
   pending = false;
+  if (!sections.length) return;
   const threshold = bar.offsetHeight + 26;
   let selected = 0;
   sections.forEach((section, index) => {
@@ -84,4 +85,13 @@ if (counter && location.origin === new URL(document.querySelector('link[rel="can
     tag.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
     document.head.append(tag);
   }
+}
+
+for (const heading of document.querySelectorAll('.prose :is(h2,h3,h4)[id]')) {
+  const anchor = document.createElement('a');
+  anchor.className = 'anchor';
+  anchor.href = '#' + encodeURIComponent(heading.id);
+  anchor.setAttribute('aria-label', 'Link to ' + heading.textContent);
+  anchor.textContent = '#';
+  heading.append(anchor);
 }

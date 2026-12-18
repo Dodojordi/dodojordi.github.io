@@ -3,6 +3,7 @@ description: "Yizhuo Li is a PhD student at Shanghai Jiao Tong University studyi
 url: "https://dodojordi.github.io"
 repository: "Dodojordi/dodojordi.github.io"
 google_analytics_id: ""
+note_likes: true
 
 author:
   name: "Yizhuo Li"
@@ -16,12 +17,22 @@ author:
   xiaohongshu: "https://www.xiaohongshu.com/user/profile/63dd0b460000000026013295"
 
 include: [_pages]
-exclude: [README.md, Gemfile, Gemfile.lock, vendor, CV.pdf]
+exclude: [README.md, Gemfile, Gemfile.lock, vendor, CV.pdf, blog-local]
+future: false
+highlighter: rouge
 markdown: kramdown
 timezone: Asia/Shanghai
 
 # Defaults
 defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/posts/:slug/
+      math: true
+      kind: notes
   # _pages
   - scope:
       path: ""
@@ -40,4 +51,4 @@ updated: "Dec 17, 2026"
 stars_updated: "Dec 17, 2026"
 
 kramdown:
-  auto_ids: false
+  auto_ids: true
