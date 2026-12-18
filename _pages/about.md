@@ -24,7 +24,7 @@ I’m also a [Chelsea FC](https://www.chelseafc.com/en) fan. <span class="fan-em
     <img src="assets/images/shlab.png" alt="">
     <div><h3><a href="https://www.shlab.org.cn/">Shanghai AI Laboratory</a></h3>
       <strong>Research Intern</strong>
-      <p>Reinforcement learning and Olympiad reasoning with <a href="https://prime-rl.github.io/P1/">P1</a>, <a href="https://prime-rl.github.io/P1-VL/">P1-VL</a> and <a href="https://simplified-reasoning.github.io/SU-01/">SU-01</a>.</p>
+      <p>Reinforcement learning and Olympiad-level reasoning (<a href="https://prime-rl.github.io/P1/">P1</a>, <a href="https://prime-rl.github.io/P1-VL/">P1-VL</a>, and <a href="https://simplified-reasoning.github.io/SU-01/">SU-01</a>).</p>
     </div>
     <div class="period">Shanghai, China<br><strong>Nov 2025 – Present</strong></div>
   </div>

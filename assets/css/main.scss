@@ -38,7 +38,7 @@ i { font: 1em/1 Symbols; }
 }
 nav, .nav-items { display: flex; align-items: center; }
 nav { max-width: 1320px; margin: auto; padding: 12px 16px; justify-content: space-between; gap: 16px; }
-.brand { color: $ink; font-weight: bold; font-size: 18px; white-space: nowrap; }
+.brand { color: $ink; font-weight: bold; font-size: clamp(15px, 4.6vw, 18px); text-wrap: balance; }
 .nav-items {
   gap: 12px; flex-wrap: wrap;
   a {

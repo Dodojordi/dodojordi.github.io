@@ -17,10 +17,6 @@
     margin-top: 24px; padding: 26px 0 0; border-top: 1px solid $hairline;
     p { font-size: 17px; text-wrap: pretty; }
     p + p { margin-top: .8em; }
-    a {
-      color: #707780; font-weight: 700; white-space: nowrap;
-    }
-    a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
   }
   .empty { margin-top: 12px; color: $secondary; }
   .entry {
