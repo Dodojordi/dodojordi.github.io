@@ -13,6 +13,16 @@
   }
   input { flex: 1 1 14rem; }
   .empty, .entry { border-top: 1px solid $hairline; padding: 24px 0; }
+  .gratitude {
+    margin-top: 24px; padding: 26px 0 0; border-top: 1px solid $hairline;
+    p { font-size: 17px; text-wrap: pretty; }
+    ul {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 16px;
+      margin-top: 18px; color: #35445b; font-weight: 600;
+      @media (max-width: 540px) { grid-template-columns: repeat(2, 1fr); }
+      @media (max-width: 360px) { grid-template-columns: 1fr; }
+    }
+  }
   .empty { margin-top: 12px; color: $secondary; }
   .entry {
     h2 { margin: 5px 0; line-height: 1.35; }

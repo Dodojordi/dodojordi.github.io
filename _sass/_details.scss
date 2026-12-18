@@ -1,6 +1,6 @@
 .appointment {
   padding: 16px 24px; gap: 16px;
-  img { width: 140px; height: 82px; object-fit: contain; }
+  > img { padding: 6px; width: 140px; height: 82px; object-fit: contain; }
   .period { text-align: right; margin-left: auto; color: $secondary; font-size: 15px; line-height: 1.5; white-space: nowrap; }
   h3 { font-size: 19px; letter-spacing: normal; margin-bottom: 2px; }
   h3 a { color: $ink; }
@@ -86,7 +86,7 @@
   @keyframes pulse { 50% { opacity: .74; } }
 }
 @media (prefers-reduced-motion: reduce) {
-  .paper, .paper-figure, .teaser, .appointment, .resources a, address i, address img {
+  .portrait, .paper, .teaser img, .appointment, .appointment > img, .resources a, address i, address img {
     transition: none !important; transform: none !important;
   }
 }

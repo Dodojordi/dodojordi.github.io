@@ -1,10 +1,14 @@
 {% assign boldname = site.author.name | prepend: '<strong>' | append: '</strong>' %}
 {% assign venue = p.venue | split: ' ' | first | downcase %}
-<article class="paper{% if p.thumbnail %} illustrated{% endif %}" id="{{ p.id }}">
-  {% if p.thumbnail %}
+{% assign thumbnail = nil %}
+{% if p.role == 'Co-first author' or reports contains p %}
+  {% assign thumbnail = p.thumbnail %}
+{% endif %}
+<article class="paper{% if thumbnail %} illustrated{% endif %}" id="{{ p.id }}">
+  {% if thumbnail %}
   <div class="paper-figure">
     <button class="teaser" type="button" aria-haspopup="dialog" aria-label="Enlarge Figure 1 of {{ p.title | escape }}">
-      <img src="{{ p.thumbnail }}" alt="{{ p.figure_alt | escape }}">
+      <img src="{{ thumbnail }}" alt="{{ p.figure_alt | escape }}">
     </button>
   </div>
   {% endif %}
