@@ -12,6 +12,11 @@
       {% if a.wechat_qr %}aria-haspopup="dialog" data-qr="{{ a.wechat_qr | escape }}"{% else %}disabled{% endif %}>
       <i class="brands" aria-hidden="true">&#xf1d7;</i>
     </button>
+    {% if a.xiaohongshu %}
+    <a class="xiaohongshu" href="{{ a.xiaohongshu | escape }}" title="小红书" aria-label="Xiaohongshu">
+      <img src="assets/images/xiaohongshu.svg" width="42" height="42" alt="">
+    </a>
+    {% endif %}
   </address>
   <p class="updated">Updated: {{ site.updated }}</p>
 </aside>

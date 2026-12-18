@@ -70,12 +70,13 @@ nav { max-width: 1400px; margin: auto; padding: 12px 16px; justify-content: spac
   border: 1px solid $hairline; box-shadow: 0 6px 18px rgba(16,24,40,.14);
 }
 address {
-  margin-top: 14px; display: flex; align-items: center; gap: 10px;
+  margin-top: 14px; display: flex; align-items: center; gap: 8px;
   font-style: normal; min-height: 34px;
-  > * { display: inline-flex; gap: 10px; align-items: center; }
+  > * { display: inline-flex; gap: 8px; align-items: center; }
   > * + *::before { content: "|"; color: $secondary; font-size: 18px; line-height: 1; }
-  i { font-size: 28px; transition: transform .15s; }
-  a:hover i, button:enabled:hover i { transform: translateY(-3px); }
+  i { font-size: 28px; }
+  i, img { transition: transform .15s; }
+  a:hover i, a:hover img, button:enabled:hover i { transform: translateY(-3px); }
   .mail { color: #107bd0; }
   .github { color: #171515; }
   .scholar { color: #4081ec; }

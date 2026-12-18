@@ -13,6 +13,7 @@ author:
   email: "dodojordi2004@gmail.com"
   github: "Dodojordi"
   wechat_qr: "assets/images/wechat.jpg"
+  xiaohongshu: "https://www.xiaohongshu.com/user/profile/63dd0b460000000026013295"
 
 include: [_pages]
 exclude: [README.md, Gemfile, Gemfile.lock, vendor, CV.pdf]
