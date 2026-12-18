@@ -12,19 +12,14 @@
   padding-bottom: 5px; letter-spacing: .2px;
   border-bottom: 1px dashed $hairline; margin: 5px 0 10px;
 }
-.appointment {
+.appointment, .paper {
   position: relative; display: flex; align-items: center;
-  border: 1px solid #e7e7e7; border-radius: 14px;
-  background: #fff;
-  box-shadow: 0 1px 2px rgba(0,0,0,.035), 0 4px 12px -6px rgba(0,0,0,.08);
-  transition: transform .22s ease, box-shadow .22s ease;
-}
-.paper {
-  position: relative; display: flex; align-items: center;
-  margin: 0 -20px 9px;
   background: $card; border: 1px solid $hairline; border-radius: 14px;
   filter: drop-shadow(0 10px 24px rgba(16,24,40,.12));
   transition: transform 200ms ease, filter 200ms ease;
+}
+.paper {
+  margin: 0 -20px 9px;
   h4 { font: inherit; line-height: 1.5; margin-bottom: 4px; }
   h4 a { color: $ink; font-weight: 700; line-height: 1.4; vertical-align: middle; }
   h4 a:hover { color: $blue; }
@@ -45,19 +40,14 @@
   }
 }
 @media (hover: hover) and (pointer: fine) {
-  .appointment:hover {
-    z-index: 1;
-    box-shadow: 0 2px 4px rgba(0,0,0,.035), 0 12px 28px -8px rgba(0,0,0,.16);
-    transform: translateY(-3px);
-  }
-  .paper:hover {
+  .appointment:hover, .paper:hover {
     z-index: 1;
     filter: drop-shadow(0 18px 36px rgba(16,24,40,.18));
     transform: translateY(-4px);
-    .teaser img {
-      transform: translateY(-4px) scale(1.01);
-      box-shadow: 0 10px 20px rgba(16,24,40,.16);
-    }
+  }
+  .paper:hover .teaser img {
+    transform: translateY(-4px) scale(1.01);
+    box-shadow: 0 10px 20px rgba(16,24,40,.16);
   }
 }
 .venue {
