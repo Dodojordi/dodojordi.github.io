@@ -1,7 +1,9 @@
 const params = new URLSearchParams(location.search);
 const kind = params.get('category') === 'notes' ? 'notes' : 'papers';
 document.querySelector(`.categories a[data-kind="${kind}"]`).setAttribute('aria-current', 'page');
-document.getElementById('acknowledgments').hidden = kind !== 'notes';
+for (const section of document.querySelectorAll('[data-category]')) {
+  section.hidden = section.dataset.category !== kind;
+}
 
 const filters = document.getElementById('filters');
 if (filters) {

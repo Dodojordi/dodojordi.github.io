@@ -10,7 +10,8 @@ summary: Research notes and essays by Yizhuo Li.
   <a class="back" href="{{ '/blog/feed.xml' | relative_url }}">RSS ↗</a>
 </div>
 <h1>Blog</h1>
-<p class="deck">Personal notes and paper reviews.</p>
+<p class="deck" data-category="papers">Personal notes and paper reviews.</p>
+<p class="deck" data-category="notes" lang="zh-Hans" hidden>要真诚，要善良。</p>
 <nav class="categories" aria-label="Blog categories">
   {% for pair in site.data.topics %}<a href="?category={{ pair[0] }}" data-kind="{{ pair[0] }}">{{ pair[1] }}</a>{% endfor %}
 </nav>
@@ -54,7 +55,7 @@ summary: Research notes and essays by Yizhuo Li.
 {% else %}
 <p class="empty">No posts yet. <a href="{{ '/' | relative_url }}#publications-section">Browse publications →</a></p>
 {% endif %}
-<section class="gratitude" id="acknowledgments" hidden aria-labelledby="gratitude-heading">
+<section class="gratitude" id="acknowledgments" data-category="notes" hidden aria-labelledby="gratitude-heading">
   <h2 id="gratitude-heading">Gratitude</h2>
   <p>I tend to second-guess myself, and sometimes I come back to the same question even after we’ve talked it through. I know how much patience that can take.</p>
   <p>I’ve been lucky to meet so many senior student researchers who were always willing to help me when I got stuck. Among them, I’m especially grateful to
