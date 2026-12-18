@@ -2,9 +2,11 @@
 {% assign venue = p.venue | split: ' ' | first | downcase %}
 <article class="paper{% if p.thumbnail %} illustrated{% endif %}" id="{{ p.id }}">
   {% if p.thumbnail %}
-  <button class="teaser" type="button" aria-haspopup="dialog" aria-label="Enlarge Figure 1 of {{ p.title | escape }}">
-    <img src="{{ p.thumbnail }}" alt="{{ p.figure_alt | escape }}">
-  </button>
+  <div class="paper-figure">
+    <button class="teaser" type="button" aria-haspopup="dialog" aria-label="Enlarge Figure 1 of {{ p.title | escape }}">
+      <img src="{{ p.thumbnail }}" alt="{{ p.figure_alt | escape }}">
+    </button>
+  </div>
   {% endif %}
   <div class="info">
     {% if p.new %}<span class="fresh">New!</span>{% endif %}

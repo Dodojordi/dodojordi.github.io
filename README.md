@@ -26,7 +26,7 @@ bundle exec jekyll serve
 | 顶部问候语、个人资料卡、页脚 | [导航模板](_includes/masthead.html)、[资料卡模板](_includes/author-profile.html)、[页面布局](_layouts/default.html) |
 | 字体、颜色、手机排版 | [主样式](assets/css/main.scss)、[分栏样式](_sass/) |
 
-调整首页栏目顺序时，同时移动 `about.md` 里的对应区块和导航配置里的条目。导航链接要与区块的 `id` 一致。更新资料后，手动修改 `updated`，它决定头像下方显示的日期。
+调整首页栏目顺序时，同时移动 `about.md` 里的对应区块和导航配置里的条目。导航链接要与区块的 `id` 一致。更新资料后，手动修改 `updated`，它决定首页个人资料栏显示的日期。
 
 ### 添加一篇论文
 
