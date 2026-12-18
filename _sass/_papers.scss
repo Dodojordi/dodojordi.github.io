@@ -35,13 +35,10 @@
   img {
     display: block; width: 100%; height: auto; max-height: 180px;
     object-fit: contain;
+    border-radius: 10px; border: 1px solid $hairline; background: white;
   }
 }
-.appointment > img, .teaser img {
-  border-radius: 10px; border: 1px solid $hairline; background: white;
-}
-.portrait, .appointment > img, .teaser img {
-
+.portrait, .teaser img {
   box-shadow: 0 6px 16px rgba(16,24,40,.12);
   transition: transform 200ms ease, box-shadow 200ms ease;
 }
@@ -53,6 +50,8 @@
   }
   .portrait:hover, .appointment:hover > img, .paper:hover .teaser img {
     transform: translateY(-4px) scale(1.01);
+  }
+  .portrait:hover, .paper:hover .teaser img {
     box-shadow: 0 10px 20px rgba(16,24,40,.16);
   }
 }
