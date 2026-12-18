@@ -1,10 +1,7 @@
 const params = new URLSearchParams(location.search);
-const categories = [...document.querySelectorAll('.categories a')];
-const selected = categories.find(a => a.dataset.kind === params.get('category'));
-if (selected) {
-  selected.setAttribute('aria-current', 'page');
-  selected.href = location.pathname;
-}
+const kind = params.get('category') === 'notes' ? 'notes' : 'papers';
+document.querySelector(`.categories a[data-kind="${kind}"]`).setAttribute('aria-current', 'page');
+document.getElementById('acknowledgments').hidden = kind !== 'notes';
 
 const filters = document.getElementById('filters');
 if (filters) {
@@ -14,7 +11,6 @@ if (filters) {
     tags: Array.from(node.querySelectorAll('.topic'), tag => tag.textContent),
     text: (node.textContent + ' ' + node.dataset.keywords).toLowerCase()
   }));
-  const kind = selected?.dataset.kind;
   const pages = document.getElementById('pagination');
   const prev = document.getElementById('prev');
   const next = document.getElementById('next');
@@ -25,7 +21,7 @@ if (filters) {
     const {q, tag, from, to, sort} = Object.fromEntries(values);
     const words = q.toLowerCase().trim().split(/\s+/);
     const results = posts.filter(({node, date, tags, text}) =>
-      (!kind || node.dataset.kind === kind) &&
+      node.dataset.kind === kind &&
       (!tag || tags.includes(tag)) && (!from || date >= from) && (!to || date <= to) &&
       words.every(word => text.includes(word))
     );
@@ -44,7 +40,7 @@ if (filters) {
     document.getElementById('page-info').textContent = current + ' / ' + count;
     const url = new URL(location.href);
     url.search = '';
-    if (kind) url.searchParams.set('category', kind);
+    if (kind !== 'papers') url.searchParams.set('category', kind);
     for (const [key, value] of values) {
       if (value && !(key === 'sort' && value === 'desc')) url.searchParams.set(key, value);
     }
