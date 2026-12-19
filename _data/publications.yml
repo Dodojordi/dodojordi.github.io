@@ -52,6 +52,13 @@
   dataset: https://huggingface.co/datasets/rookiexiong/setcon_training_datasets
   stars: 21
 
+- id: tppo
+  title: 'TPPO: Tracking-Value PPO for Language Model Reasoning'
+  authors: Futing Wang, Chenxi Li, Jianhao Yan†, Yun Luo‡†, Zhi Wang, Yizhuo Li, Runzhe Zhan, Yu Cheng†, Tao Lin†
+  venue: ICLR 2027
+  paper: https://arxiv.org/abs/2610.16794
+  code: https://github.com/LINs-lab/TPPO
+
 - id: simpleopd
   thumbnail: assets/images/simpleopd.png
   figure_alt: "IMO-ProofBench scores before and after applying SimpleOPD."
